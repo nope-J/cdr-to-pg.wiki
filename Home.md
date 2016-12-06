@@ -26,3 +26,6 @@ redis中的Key格式：cti-link-data-collect.statistic.hotline.{enterpriseId}.{h
 |最小通话时长|ib_min_bridge_time||
 |地区统计|area_code_%s_ib_total_count|如：<br/>统计北京地区来电量，Hash Key为:area_code_010_ib_total_count|
 
+
+| 统计项|Hash Key| 说明 |
+|------|------|------|
