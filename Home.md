@@ -63,13 +63,13 @@ JSON格式数据：
 
 data定义：    
 
-| 字段            |可选      |描述          |
+| 字段            |可 选      |描述          |
 | -------------|---------|-------|
-|ib_total_count |必选 |总来电数|
+|ib_total_count |必 选 |总来电数|
 |ib_tel_landline_count|必选 |固话来电数|
 |ib_tel_mobile_count|必选 |手机来电数|
-|ib_ivr_count|必选 |进入IVR数|
-|ib_direct_tel_count|必选 |直转电话/分机数|
+|ib_ivr_count|必 选 |进入IVR数|
+|ib_direct_tel_count|必 选 |直转电话/分机数|
 |ib_direct_queue_count|必选 |直转队列|
 |ib_direct_cno_count|必选 |直转座席|
 |ib_system_no_answer_count|必选|系统未接听数|
