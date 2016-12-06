@@ -65,7 +65,7 @@ data定义：
 
 | 字段            |可选      |描述          |
 | --------------- |---------|-------|
-|ib_total_count  |必选 |总来电数 |
+|ib_total_count |必选|总来电数|
 |ib_tel_landline_count|必选|固话来电数|
 |ib_tel_mobile_count|必选|手机来电数|
 |ib_ivr_count|必选|进入IVR数|
