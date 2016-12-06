@@ -38,7 +38,7 @@ Content-Type: application/json; charset=utf-8
 
 ##1.呼入监控统计
 * URL格式：   
-http://api.cti-link-data.com/interface/v1/cdrIb/query/hour
+http://api.cti-link-data.com/
 
 
 * 输入参数：    
