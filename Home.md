@@ -102,6 +102,10 @@ data定义：
 |ib_answered_count|必选|人工接听数|
 |ib_unanswered_count|必选|非人工接听数|
 |ib_total_time|必选|总时长|
+|ib_total_bridge_time|必选|总通话时长|
+|ib_max_bridge_time|必选|最大通话时长|
+|ib_min_bridge_time|必选|最小通话时长|
+|area_code_%s_ib_total_count|必选|地区统计，如：<br/>统计北京地区来电量，  Hash Key为:area_code_010_ib_total_count|
 
 
 
