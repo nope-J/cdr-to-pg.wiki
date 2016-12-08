@@ -82,7 +82,7 @@ data定义：
 |ib_total_bridge_time|必选|总通话时长|
 |ib_max_bridge_time|必选|最大通话时长|
 |ib_min_bridge_time|必选|最小通话时长|
-|area_code_%s_ib_total_count|必选|地区统计，如：<br/>统计北京地区来电量，Hash Key为:area_code_010_ib_total_count|
+|area_code_%s_ib_total_count|必选|地区统计|
 
 
 | 字段          |可选      |描述|
